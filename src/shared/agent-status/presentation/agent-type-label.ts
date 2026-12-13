@@ -37,6 +37,7 @@ const WELL_KNOWN_LABELS: Record<string, string> = {
   muse: 'Muse',
   zcode: 'ZCode',
   dsh: 'DeepSeek Harness',
+  dsa: 'DSA',
   dsb: 'DeepSeek Build',
   reasonix: 'Reasonix',
   jcode: 'Jcode',

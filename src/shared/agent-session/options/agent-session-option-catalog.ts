@@ -30,6 +30,12 @@ const CATALOGS: AgentSessionOptionCatalogMap = {
   claude: CLAUDE_SESSION_OPTION_CATALOG,
   codebuddy: CODEBUDDY_SESSION_OPTION_CATALOG,
   codex: CODEX_SESSION_OPTION_CATALOG,
+  dsa: {
+    models: [{ id: 'dsa-local', label: 'DSA Local', isDefault: true, options: [] }],
+    supportsWorkerLaunchPreferences: true,
+    defaultModelIsCliDefault: true,
+    modelApply: {}
+  },
   gemini: GEMINI_SESSION_OPTION_CATALOG,
   cursor: CURSOR_SESSION_OPTION_CATALOG,
   grok: GROK_SESSION_OPTION_CATALOG,

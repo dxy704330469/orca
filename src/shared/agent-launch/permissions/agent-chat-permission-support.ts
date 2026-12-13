@@ -56,6 +56,7 @@ export const NATIVE_CHAT_AGENTS = [
   'devin',
   'codebuddy',
   'dsh',
+  'dsa',
   'qoder-cn'
 ] as const
 
@@ -96,6 +97,7 @@ const AGENT_CHAT_PERMISSION_MODES_BY_AGENT: Record<
   // CodeBuddy's own modes, as Claude Code's: Accept Edits, and Auto has a model review each action.
   codebuddy: CLAUDE_CHAT_PERMISSION_MODES,
   dsh: ACP_CHAT_PERMISSION_MODES,
+  dsa: null,
   'qoder-cn': ACP_CHAT_PERMISSION_MODES
 }
 

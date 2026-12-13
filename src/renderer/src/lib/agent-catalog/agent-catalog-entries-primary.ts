@@ -1,4 +1,5 @@
 import { getCatalogPlatform } from './agent-catalog-platform'
+import { TUI_AGENT_DISPLAY_NAMES } from '../../../../shared/agent-launch/catalog/tui-agent-display-names'
 import openClaudeLogoUrl from '../../../../../resources/openclaude-logo.png?url'
 import {
   getTuiAgentLaunchCommand,
@@ -92,6 +93,13 @@ export function primaryAgentCatalogEntries(): AgentCatalogEntry[] {
       label: translate('auto.lib.agent.catalog.muse_label', 'Muse'),
       cmd: 'muse',
       homepageUrl: 'https://dev.meta.ai/docs/muse-code'
+    },
+    {
+      id: 'dsa',
+      label: TUI_AGENT_DISPLAY_NAMES.dsa,
+      cmd: 'dsa-shell',
+      searchAliases: ['dingtalk super agent', '小钉'],
+      homepageUrl: 'http://127.0.0.1:18080/chat/'
     },
     {
       id: 'dsh',

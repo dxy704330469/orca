@@ -185,10 +185,7 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
     suppressOscColorQueryReplies: true
   },
   aider: { detectCmd: 'aider', promptInjectionMode: 'stdin-after-start' },
-  goose: {
-    detectCmd: 'goose',
-    promptInjectionMode: 'stdin-after-start'
-  },
+  goose: { detectCmd: 'goose', promptInjectionMode: 'stdin-after-start' },
   amp: {
     detectCmd: 'amp',
     promptInjectionMode: 'stdin-after-start'
@@ -309,6 +306,7 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
     // Why: Windows Muse reads console input records (crossterm), so an Enter landing mid-paste stays in its draft (#43126).
     windowsInputRecordPasteNewline: 'alt-enter'
   },
+  dsa: { detectCmd: 'dsa-shell', promptInjectionMode: 'stdin-after-start' },
   dsh: {
     detectCmd: 'dsh-tui',
     detectCmdAliases: ['dst'],
